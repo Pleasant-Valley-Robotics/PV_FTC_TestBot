@@ -1,0 +1,16 @@
+open powershell
+
+cd "/Program Files (x86)/REV Robotics/REV Hardware Client/android-tools/"
+./adb.exe connect 192.168.43.1
+
+if it starts acting weird
+./adb.exe kill-server
+./adb.exe start-server
+./adb.exe connect 192.168.43.1
+
+also make sure you are actually connected to the robot wifi
+and have not just been connected to guest for 10 minutes
+
+//Push the gobuildapinpoint code to robot
+//Put into config
+//use it with code.
